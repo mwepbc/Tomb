@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tomd of the Mask</title>
+    <link rel="icon" href="assets/img/ico.webp" type=”image/webp”>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="coins">
+            <img src="assets/img/icons/Icon=coin.png" alt="">
+            <p>0</p>
+        </div>
+
+        <div class="stars">
+            <img src="assets/img/icons/Icon=star.png" id="star1" class="star_l">
+            <img src="assets/img/icons/Icon=star.png" id="star2" class="star_l">
+            <img src="assets/img/icons/Icon=star.png" id="star3" class="star_l">
+
+            <img src="assets/img/icons/star_dark.png" id="star1_d" class="star_d">
+            <img src="assets/img/icons/star_dark.png" id="star2_d" class="star_d">
+            <img src="assets/img/icons/star_dark.png" id="star3_d" class="star_d">
+        </div>
+
+        <div class="pause">
+            <button style="background-image:url(assets/img/pause.png);" onclick="viewElement(menu); "></button>
+        </div>
+    </header>
+
+    <article>
+
+        <section class="boost">
+            <img>
+            <p></p>
+        </section>
+
+        <section class="menu">
+            <div class="level_x">
+                <p>
+                    МЕНЮ
+                </p>
+                <img src="assets/img/cross.png" alt="" width="30px" height="30px" class="close_menu" onclick="hideElement(menu)">
+            </div>
+
+            <div class="settings">
+                <button style="background-image: url(assets/img/music_settings.png);" ></button>
+                <button style="background-image: url(assets/img/volume_settings.png)"></button>
+                <button style="background-image: url(assets/img/click_settings.png);" onclick="alert();"></button>
+            </div>
+
+            <div class="acts">
+                <button style="background-image: url(assets/img/back.png);" onclick="location.reload()"></button>
+                <button style="background-image: url(assets/img/resume.png);" onclick="hideElement(menu)"></button>
+            </div>
+        </section>
+
+        <section>
+            <img src="assets/img/Logo.webp" alt="" class="logo">
+        </section>
+
+        <section class="play">
+            <button onclick="edit()" class="level">+</button>
+            <button onclick="play(1)" class="level">1</button>
+            <button onclick="play(2)" class="level">2</button>
+            <button onclick="play(3)" class="level">3</button>
+            <button onclick="play(4)" class="level">4</button>
+            <button onclick="play(5)" class="level">5</button>
+            <button onclick="play(6)" class="level">6</button>
+
+        </section>
+        
+        <canvas id="gameZone">
+            
+        </canvas>
+
+        <div class="blocks">
+            <img src="assets/img/map/Numer Box=B1.png" alt="numberBoxB1">
+            <img src="assets/img/map/Numer Box=B2.png" alt="numberBoxB2">
+            <img src="assets/img/map/Numer Box=B3.png" alt="numberBoxB3">
+            <img src="assets/img/map/Numer Box=B4.png" alt="numberBoxB4">
+            <img src="assets/img/map/Numer Box=B5.png" alt="numberBoxB5">
+            <img src="assets/img/map/Numer Box=B6.png" alt="numberBoxB6">
+            <img src="assets/img/map/Numer Box=B7.png" alt="numberBoxB7">
+            <img src="assets/img/map/Numer Box=B8.png" alt="numberBoxB8">
+            <img src="assets/img/map/Numer Box=B9.png" alt="numberBoxB9">
+            <img src="assets/img/map/Numer Box=B10.png" alt="numberBoxB10">
+            <img src="assets/img/map/Numer Box=B11.png" alt="numberBoxB11">
+            <img src="assets/img/map/Numer Box=B12.png" alt="numberBoxB12">
+            <img src="assets/img/map/Numer Box=B13.png" alt="numberBoxB13">
+            <img src="assets/img/map/Numer Box=B14.png" alt="numberBoxB14">
+            <img src="assets/img/map/Numer Box=C1.png" alt="numberBoxC1">
+            <img src="assets/img/map/Numer Box=C2.png" alt="numberBoxC2">
+            <img src="assets/img/map/Numer Box=C3.png" alt="numberBoxC3">
+            <img src="assets/img/map/Numer Box=C4.png" alt="numberBoxC4">
+
+            <img src="assets/img/map/spikes.webp" alt="spikes">
+            <img src="assets/img/map/spikes_angle_bottom_left.png" alt="spikes_angle_bottom_left">
+            <img src="assets/img/map/spikes_angle_bottom_right.png" alt="spikes_angle_bottom_right">
+            <img src="assets/img/map/spikes_angle_top_left.png" alt="spikes_angle_top_left">
+            <img src="assets/img/map/spikes_angle_top_right.png" alt="spikes_angle_top_right">
+            <img src="assets/img/map/spikes_bottom.png" alt="spikes_bottom">
+            <img src="assets/img/map/spikes_left.png" alt="spikes_left">
+            <img src="assets/img/map/spikes_right.png" alt="spikes_right">
+            <img src="assets/img/map/spikes_top.png" alt="spikes_top">
+
+            <img src="assets/img/map/hspikes.png" alt="hspikes">
+
+            
+            <img src="assets/img/map/dot_light.png" alt="dot">
+            <img src="assets/img/icons/Icon=coin.png" alt="coin">
+            <img src="assets/img/icons/Icon=star.png" alt="star">
+            <img src="assets/img/icons/Icon=Thunder.png" alt="thunder">
+            
+            
+            <img src="assets/img/map/exit.webp" alt="exit">
+            <img src="assets/img/player/player.png" alt="player">
+            <img src="assets/img/enemy/enemy.png" alt="enemy">
+
+            <img src="assets/img/map/empty.png" alt="empty">
+            <img src="assets/img/cat_ico.png" alt="cat">
+
+        </div>
+    </article>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/map.js"></script>
+    <script src="assets/js/enemy.js"></script>
+    <script src="assets/js/edit.js"></script>
+    <script src="assets/js/animation.js"></script>
+    <script src="assets/js/player.js"></script>
+</body>
+</html>

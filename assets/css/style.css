@@ -1,0 +1,205 @@
+@font-face {
+    font-family: "Def";
+    src: url("../fonts/minecraft.ttf");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Def";
+
+}
+
+header {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    background: black;
+    color: white;
+    top: 0;
+    
+    z-index: 2;
+    color: yellow;
+    font-size: 20px;
+
+    margin-left: calc(50% - 240px);
+    width: 480px;
+    height: 50px;
+}
+
+
+header img {
+    width: 50px;
+    height: 50px;
+}
+
+header .coins {
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+}
+
+header .pause{
+    padding: 1%;
+    display: none;
+}
+
+header .pause button{
+    height: 50px;
+    width: 50px;
+
+    border: none;
+}
+
+.logo {
+    position: absolute;
+    width: 480px;
+    top: 10%;
+    margin-left: calc(50% - 240px);
+}
+
+article {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+}
+
+article .boost{
+    position: absolute;
+    top: 1%;
+    left: calc(50% - 230px);
+
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+
+    color: yellow;
+    font-size: 25px;
+}
+
+article .menu{  
+    position: absolute;
+    background-image: url("../img/menu.png");
+    z-index: 10;
+
+    width: 340px;
+    height: 270px;
+
+    top: 20%;
+    left: calc(50% - 170px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+    display: none;
+}
+
+.menu .level_x img{
+    position: absolute;
+
+    top: 5%;
+    right: 4%;
+}
+
+
+.menu .level_x{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 25px;
+}
+
+.menu .settings, .menu .acts{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.menu .settings{
+    padding-bottom: 5%;
+}
+
+.menu .settings button{
+    width: 55px;
+    height: 55px;
+
+    border: none;
+}
+
+.menu .acts button{
+    width: 80px;
+    height: 70px;
+
+    border: none;
+}
+
+.menu .acts{
+    padding-bottom: 2%;
+}
+
+article canvas{
+    margin-left: calc(50% - 240px);
+    width: 480px;
+    height: 720px;
+    background: black;
+}
+
+article .play {
+    position: absolute;
+    width: 300px;
+    height: 150px;
+    top: calc(50% - 150px);
+    left: calc(50% - 150px);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.play button {
+    width: 60px;
+    height: 50px;
+}
+
+.blocks {
+    display: none;
+    width: 200px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+.blocks img {
+    padding: 5px;
+    width: 30px;
+    border: 1px black;
+}
+
+.stars {
+    display: flex;
+    justify-content: space-around;
+    gap: 3px;
+}
+
+.star_d,
+.star_l {
+    display: none;
+}
+
+.level {
+    border: white;
+    background-image: url("../img/level.png");
+    font-size: 20px;
+}
+
