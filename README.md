@@ -1,11 +1,11 @@
-!!!tomb!!!
+**Tomb of the Mask**
 
-this project have been created in november 2024, published as final result of my 3 weeks educational practice.
+this project have been created in november 2024, published as final result of my 3 weeks educational practice. it is Tomb of the Mask game copycat with html\css and js.
 
 INSTRUCTIONS: 
-THIS PROJECT NOT EVEN ALPHA BETA OR ELSE, ITS JUST CRUTCHES AND FECES.
+controls: WASD to move
 
-to create own level:
+*map maker*:
     — press plus button on main screen
     — place player, exit, stars, blocks etc as you need
     — in console type saveLevel()
