@@ -5,8 +5,6 @@ this project have been created in november 2024, published as final result of my
 INSTRUCTIONS: 
 THIS PROJECT NOT EVEN ALPHA BETA OR ELSE, ITS JUST CRUTCHES AND FECES.
 
-main bug is random flight out of map. idk why it is exists. 
-
 to create own level:
     — press plus button on main screen
     — place player, exit, stars, blocks etc as you need
